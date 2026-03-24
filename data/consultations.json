@@ -1,0 +1,568 @@
+{
+  "items": [
+    {
+      "id": 19,
+      "clientId": "a5af3f4a-8ac2-4302-b763-f528e031d794",
+      "createdAt": "2026-03-24T10:28:24.419Z",
+      "mode": "search",
+      "input": "flexon mr",
+      "fileName": null,
+      "status": "Verified",
+      "result": {
+        "name": "Flexon MR",
+        "type": "Combination Muscle Relaxant and Analgesic",
+        "usedFor": "Relief of painful muscle spasms and associated musculoskeletal pain.",
+        "detailedSummary": "Flexon MR combines Ibuprofen and Paracetamol to reduce pain and inflammation, while Chlorzoxazone acts as a muscle relaxant. It works by blocking pain signals and relaxing skeletal muscles to improve mobility.",
+        "dosage": "Typically one tablet two to three times daily for adults, as directed by a physician.",
+        "sideEffects": [
+          "Dizziness or drowsiness",
+          "Nausea or stomach upset",
+          "Heartburn or indigestion"
+        ],
+        "alternatives": [
+          "Myospaz",
+          "Mobizox",
+          "Cyclobenzaprine"
+        ],
+        "precautions": [
+          "Avoid alcohol while taking this medication",
+          "Consult doctor if you have ulcers",
+          "May cause drowsiness; avoid driving"
+        ],
+        "confidence": 0.95
+      }
+    },
+    {
+      "id": 18,
+      "clientId": "a5af3f4a-8ac2-4302-b763-f528e031d794",
+      "createdAt": "2026-03-24T10:13:05.577Z",
+      "mode": "search",
+      "input": "Paracetamol",
+      "fileName": null,
+      "status": "Verified",
+      "result": {
+        "name": "Paracetamol",
+        "type": "Analgesic and Antipyretic",
+        "usedFor": "Relief of mild to moderate pain such as headaches or toothaches, and the reduction of fever.",
+        "detailedSummary": "Paracetamol works by inhibiting prostaglandin synthesis in the central nervous system to elevate the pain threshold. It also acts on the hypothalamus to facilitate heat loss, effectively reducing fever.",
+        "dosage": "Adults: 500mg-1000mg every 4-6 hours. Maximum 4000mg per 24 hours.",
+        "sideEffects": [
+          "Nausea",
+          "Skin rash",
+          "Liver toxicity with overdose"
+        ],
+        "alternatives": [
+          "Ibuprofen",
+          "Aspirin",
+          "Naproxen"
+        ],
+        "precautions": [
+          "Avoid excessive alcohol",
+          "Do not exceed daily limit",
+          "Check other medicines for paracetamol"
+        ],
+        "confidence": 1
+      }
+    },
+    {
+      "id": 17,
+      "clientId": "ad23aca5-b675-453c-bb6c-4b083fdca7ee",
+      "createdAt": "2026-03-24T09:46:46.777Z",
+      "mode": "scan",
+      "input": "fever.jpeg",
+      "fileName": "fever.jpeg",
+      "status": "Verified",
+      "result": {
+        "name": "Aceclofenac & Paracetamol (NIMRISE-AP)",
+        "type": "NSAID and Analgesic Combination",
+        "usedFor": "Relief of pain and inflammation in conditions like osteoarthritis, rheumatoid arthritis, and ankylosing spondylitis, as well as general fever and muscle pain.",
+        "detailedSummary": "This medication combines Aceclofenac, an NSAID that reduces inflammation and pain, with Paracetamol, which lowers fever and provides additional pain relief. It works by blocking chemical messengers in the brain and body that cause pain and swelling.",
+        "dosage": "Commonly one tablet twice daily for adults. Always follow a healthcare provider's specific instructions.",
+        "sideEffects": [
+          "Nausea or vomiting",
+          "Stomach pain or indigestion",
+          "Dizziness or drowsiness"
+        ],
+        "alternatives": [
+          "Ibuprofen",
+          "Naproxen",
+          "Diclofenac"
+        ],
+        "precautions": [
+          "Avoid alcohol consumption",
+          "Consult doctor if pregnant",
+          "Monitor for liver or kidney issues"
+        ],
+        "confidence": 0.95
+      }
+    },
+    {
+      "id": 16,
+      "clientId": "ad23aca5-b675-453c-bb6c-4b083fdca7ee",
+      "createdAt": "2026-03-24T09:45:31.210Z",
+      "mode": "scan",
+      "input": "C5157814-DCBA-4629-81C7-F3F1FC60FF45.jpeg",
+      "fileName": "C5157814-DCBA-4629-81C7-F3F1FC60FF45.jpeg",
+      "status": "Verified",
+      "result": {
+        "name": "Unknown",
+        "type": "N/A",
+        "usedFor": "N/A",
+        "detailedSummary": "The provided image does not contain a medicine package or any identifiable medical information. It appears to be a festive greeting or cultural image related to Gudi Padwa.",
+        "dosage": "N/A",
+        "sideEffects": [
+          "Consult a healthcare professional for side-effect guidance."
+        ],
+        "alternatives": [
+          "Consult a healthcare professional for alternatives."
+        ],
+        "precautions": [],
+        "confidence": 0
+      }
+    },
+    {
+      "id": 15,
+      "clientId": "ad23aca5-b675-453c-bb6c-4b083fdca7ee",
+      "createdAt": "2026-03-23T11:59:49.351Z",
+      "mode": "scan",
+      "input": "0AB5D80B-F687-47E2-A31C-3529A89D5D6B.jpg",
+      "fileName": "0AB5D80B-F687-47E2-A31C-3529A89D5D6B.jpg",
+      "status": "Verified",
+      "result": {
+        "name": "Human Actrapid (Soluble Insulin)",
+        "type": "Short-acting insulin",
+        "usedFor": "Management of type 1 and type 2 diabetes mellitus to control high blood sugar levels.",
+        "detailedSummary": "Actrapid is a short-acting human insulin that works by facilitating the uptake of glucose into cells and inhibiting glucose production by the liver. It helps maintain stable blood sugar levels, particularly after meals, to prevent long-term diabetes complications.",
+        "dosage": "Highly individualized; typically injected subcutaneously 30 minutes before a meal as directed by a doctor.",
+        "sideEffects": [
+          "Low blood sugar",
+          "Injection site reactions",
+          "Weight gain"
+        ],
+        "alternatives": [
+          "Humulin R",
+          "Novolin R",
+          "Insuman Rapid"
+        ],
+        "precautions": [
+          "Monitor blood glucose regularly",
+          "Rotate injection sites",
+          "Store in a refrigerator"
+        ],
+        "confidence": 1
+      }
+    },
+    {
+      "id": 14,
+      "clientId": "ad23aca5-b675-453c-bb6c-4b083fdca7ee",
+      "createdAt": "2026-03-23T11:57:54.354Z",
+      "mode": "scan",
+      "input": "2AA2F720-9171-4643-9BB8-96C50C94A2ED.jpg",
+      "fileName": "2AA2F720-9171-4643-9BB8-96C50C94A2ED.jpg",
+      "status": "Verified",
+      "result": {
+        "name": "Insulin Glargine (Lantus)",
+        "type": "Prescription Injectable Medication",
+        "usedFor": "Long-acting insulin used to control high blood sugar in adults and children with diabetes mellitus.",
+        "detailedSummary": "Insulin Glargine is a long-acting form of insulin that mimics the body's natural basal insulin production. It works by lowering blood glucose levels through increased uptake of glucose by peripheral tissues and decreased hepatic glucose production. This medication is typically administered once daily to provide a steady, prolonged effect.",
+        "dosage": "Dosage is highly individualized and determined by a healthcare provider based on blood glucose monitoring.",
+        "sideEffects": [
+          "Hypoglycemia (low blood sugar)",
+          "Weight gain",
+          "Injection site reactions"
+        ],
+        "alternatives": [
+          "Insulin Detemir",
+          "Insulin Degludec",
+          "Regular Insulin"
+        ],
+        "precautions": [
+          "Requires prescription and medical supervision.",
+          "Monitor blood sugar closely.",
+          "Never share insulin pens or vials."
+        ],
+        "confidence": 0.95
+      }
+    },
+    {
+      "id": 13,
+      "clientId": "ad23aca5-b675-453c-bb6c-4b083fdca7ee",
+      "createdAt": "2026-03-23T11:56:29.877Z",
+      "mode": "scan",
+      "input": "0AB5D80B-F687-47E2-A31C-3529A89D5D6B.jpg",
+      "fileName": "0AB5D80B-F687-47E2-A31C-3529A89D5D6B.jpg",
+      "status": "Verified",
+      "result": {
+        "name": "Human Actrapid (Soluble Insulin Injection I.P.)",
+        "type": "Prescription Injectable Medication",
+        "usedFor": "Management of diabetes mellitus to control blood sugar levels.",
+        "detailedSummary": "Human Actrapid is a type of rapid-acting insulin used to manage high blood sugar in people with diabetes. It works by mimicking the body's natural insulin, helping glucose move from the blood into cells for energy or storage. This action lowers the blood glucose concentration.",
+        "dosage": "Dosage is highly individualized and determined by a healthcare provider based on blood glucose monitoring.",
+        "sideEffects": [
+          "Hypoglycemia (low blood sugar)",
+          "Injection site reactions",
+          "Weight gain"
+        ],
+        "alternatives": [
+          "Insulin Lispro (Humalog)",
+          "Insulin Aspart (NovoLog)",
+          "Glipizide (Oral medication)"
+        ],
+        "precautions": [
+          "Requires refrigeration; do not freeze.",
+          "Must be administered by injection as directed.",
+          "Monitor blood sugar closely after use."
+        ],
+        "confidence": 0.95
+      }
+    },
+    {
+      "id": 12,
+      "clientId": "ad23aca5-b675-453c-bb6c-4b083fdca7ee",
+      "createdAt": "2026-03-23T11:55:29.764Z",
+      "mode": "search",
+      "input": "kjkkjjj",
+      "fileName": null,
+      "status": "Verified",
+      "result": {
+        "name": "Unknown",
+        "type": "General Information",
+        "usedFor": "The input provided is not recognizable as a medical term or symptom.",
+        "detailedSummary": "This response is generated because the input 'kjkkjjj' does not correspond to a known medication or clear medical symptom. Therefore, specific medical information cannot be provided.",
+        "dosage": "Please consult a healthcare professional for medical advice.",
+        "sideEffects": [
+          "None applicable"
+        ],
+        "alternatives": [
+          "Consult a doctor",
+          "Seek emergency care"
+        ],
+        "precautions": [
+          "Ensure correct spelling",
+          "Provide clear medical terms"
+        ],
+        "confidence": 0
+      }
+    },
+    {
+      "id": 11,
+      "clientId": "ad23aca5-b675-453c-bb6c-4b083fdca7ee",
+      "createdAt": "2026-03-23T11:55:16.353Z",
+      "mode": "scan",
+      "input": "plant1.webp",
+      "fileName": "plant1.webp",
+      "status": "Verified",
+      "result": {
+        "name": "Unknown",
+        "type": "Plant Disease/Pest Damage",
+        "usedFor": "This image displays symptoms of potential plant damage, likely caused by pests (like insects) or fungal/bacterial leaf spot diseases, not a human medicine.",
+        "detailedSummary": "The image shows a plant leaf exhibiting holes and brown/yellow spots, which are characteristic signs of damage from pests feeding on the leaf tissue or from a localized infection like leaf spot disease. This condition compromises the plant's ability to photosynthesize effectively and maintain structural integrity.",
+        "dosage": "Not applicable; this is not a medicine for human use.",
+        "sideEffects": [
+          "Reduced plant health",
+          "Leaf discoloration",
+          "Potential plant death"
+        ],
+        "alternatives": [
+          "Consult local gardening expert",
+          "Apply insecticidal soap",
+          "Use fungicide treatment"
+        ],
+        "precautions": [
+          "Identify the specific cause first",
+          "Avoid chemical overuse",
+          "Isolate severely affected plants"
+        ],
+        "confidence": 0.1
+      }
+    },
+    {
+      "id": 10,
+      "clientId": "ad23aca5-b675-453c-bb6c-4b083fdca7ee",
+      "createdAt": "2026-03-23T11:45:28.262Z",
+      "mode": "search",
+      "input": "fever cough headeach",
+      "fileName": null,
+      "status": "Verified",
+      "result": {
+        "name": "Fever and Cough Relief",
+        "type": "Symptom Search",
+        "usedFor": "Managing symptoms: fever cough headeach",
+        "detailedSummary": "This search addresses common cold or flu-like symptoms. Over-the-counter options typically work by reducing fever, easing pain, and suppressing cough reflexes. They aim to provide temporary relief while the body fights the underlying cause.",
+        "dosage": "Follow package directions carefully for OTC medications. Consult a healthcare provider if symptoms persist beyond a few days.",
+        "sideEffects": [
+          "Drowsiness or dizziness",
+          "Upset stomach",
+          "Dry mouth"
+        ],
+        "alternatives": [
+          "Acetaminophen (Paracetamol)",
+          "Ibuprofen",
+          "Dextromethorphan"
+        ],
+        "precautions": [
+          "Do not mix multiple pain relievers.",
+          "Check for active ingredients carefully.",
+          "Avoid alcohol while taking these."
+        ],
+        "confidence": 0.95
+      }
+    },
+    {
+      "id": 9,
+      "clientId": "ad23aca5-b675-453c-bb6c-4b083fdca7ee",
+      "createdAt": "2026-03-23T11:43:12.280Z",
+      "mode": "scan",
+      "input": "fever.jpeg",
+      "fileName": "fever.jpeg",
+      "status": "Verified",
+      "result": {
+        "name": "Aceclofenac & Paracetamol Tablets (NIMRISE-AP)",
+        "type": "Combination Drug (NSAID and Analgesic/Antipyretic)",
+        "usedFor": "Relief of pain and inflammation associated with conditions like arthritis, musculoskeletal disorders, and fever.",
+        "detailedSummary": "This medication combines Aceclofenac, a Non-Steroidal Anti-Inflammatory Drug (NSAID), which works by blocking the production of prostaglandins that cause pain and inflammation. Paracetamol (Acetaminophen) is an analgesic and antipyretic that helps reduce pain and fever through a different mechanism in the central nervous system. Together, they provide comprehensive relief from pain, swelling, and elevated body temperature.",
+        "dosage": "Typically one tablet taken two to three times daily with food, as directed by a healthcare professional.",
+        "sideEffects": [
+          "Stomach upset or pain",
+          "Nausea or vomiting",
+          "Dizziness or headache"
+        ],
+        "alternatives": [
+          "Ibuprofen",
+          "Naproxen",
+          "Acetaminophen"
+        ],
+        "precautions": [
+          "Do not exceed recommended dose.",
+          "Avoid alcohol while taking this medication.",
+          "Consult doctor if you have stomach issues."
+        ],
+        "confidence": 0.95
+      }
+    },
+    {
+      "id": 8,
+      "clientId": "ad23aca5-b675-453c-bb6c-4b083fdca7ee",
+      "createdAt": "2026-03-23T11:42:00.597Z",
+      "mode": "scan",
+      "input": "fever.jpeg",
+      "fileName": "fever.jpeg",
+      "status": "Verified",
+      "result": {
+        "name": "Aceclofenac & Paracetamol Tablets (NIMRISE-AP)",
+        "type": "Combination Drug (NSAID and Analgesic/Antipyretic)",
+        "usedFor": "Relief of pain and inflammation associated with conditions like arthritis, musculoskeletal disorders, and fever.",
+        "detailedSummary": "This medication combines Aceclofenac, a Non-Steroidal Anti-Inflammatory Drug (NSAID), which works by blocking the production of prostaglandins that cause pain and inflammation. Paracetamol (Acetaminophen) is an analgesic and antipyretic that helps reduce pain and fever through a different mechanism in the central nervous system. Together, they provide comprehensive relief from pain, swelling, and fever.",
+        "dosage": "Typically, one tablet taken two to three times daily with food, as directed by a healthcare professional.",
+        "sideEffects": [
+          "Stomach upset or pain",
+          "Nausea or vomiting",
+          "Dizziness or headache"
+        ],
+        "alternatives": [
+          "Ibuprofen",
+          "Naproxen",
+          "Acetaminophen"
+        ],
+        "precautions": [
+          "Do not exceed recommended dose.",
+          "Avoid alcohol while taking this medication.",
+          "Consult doctor if you have stomach issues."
+        ],
+        "confidence": 0.95
+      }
+    },
+    {
+      "id": 7,
+      "clientId": "ad23aca5-b675-453c-bb6c-4b083fdca7ee",
+      "createdAt": "2026-03-23T11:37:26.368Z",
+      "mode": "search",
+      "input": "paracetamol",
+      "fileName": null,
+      "status": "Verified",
+      "result": {
+        "name": "Paracetamol (Acetaminophen)",
+        "type": "Analgesic and Antipyretic",
+        "usedFor": "Relief of mild to moderate pain and reduction of fever.",
+        "detailedSummary": "Paracetamol works primarily in the central nervous system to block pain signals and reduce fever. It is effective for headaches, muscle aches, and reducing elevated body temperature. It does not typically possess significant anti-inflammatory properties like NSAIDs.",
+        "dosage": "Typical adult dosage is 500mg to 1000mg every 4 to 6 hours, not exceeding 4000mg in 24 hours.",
+        "sideEffects": [
+          "Rarely, allergic reactions",
+          "Liver damage (overdose)",
+          "Skin rash"
+        ],
+        "alternatives": [
+          "Ibuprofen",
+          "Aspirin",
+          "Naproxen"
+        ],
+        "precautions": [
+          "Do not exceed recommended dose.",
+          "Avoid alcohol while taking.",
+          "Check other medications for acetaminophen."
+        ],
+        "confidence": 0.98
+      }
+    },
+    {
+      "id": 6,
+      "clientId": "a972111f-c368-4c35-b18b-7927f9818047",
+      "createdAt": "2026-03-23T11:14:52.234Z",
+      "mode": "scan",
+      "input": "fever.jpeg",
+      "fileName": "fever.jpeg",
+      "status": "Verified",
+      "result": {
+        "name": "Aceclofenac & Paracetamol (NIMRISE-AP)",
+        "type": "NSAID and Analgesic Combination",
+        "usedFor": "Relief of pain, inflammation, and swelling in conditions like arthritis, muscle pain, and fever.",
+        "detailedSummary": "This combination medication contains Aceclofenac, an NSAID that reduces inflammation, and Paracetamol, which acts as a pain reliever and fever reducer. Together, they work by blocking chemical messengers in the brain and body that signal pain and cause swelling.",
+        "dosage": "Typically one tablet twice daily for adults, preferably after meals. Consult a healthcare provider for specific guidance.",
+        "sideEffects": [
+          "Nausea and vomiting",
+          "Stomach pain or indigestion",
+          "Dizziness or drowsiness"
+        ],
+        "alternatives": [
+          "Ibuprofen",
+          "Naproxen",
+          "Diclofenac"
+        ],
+        "precautions": [
+          "Avoid alcohol consumption.",
+          "Consult doctor if pregnant.",
+          "Inform doctor of kidney issues."
+        ],
+        "confidence": 0.95
+      }
+    },
+    {
+      "id": 5,
+      "clientId": "a972111f-c368-4c35-b18b-7927f9818047",
+      "createdAt": "2026-03-23T11:14:18.752Z",
+      "mode": "scan",
+      "input": "Efekto-Treating-humidity-and-fungal-disease-in-plants-02.jpg",
+      "fileName": "Efekto-Treating-humidity-and-fungal-disease-in-plants-02.jpg",
+      "status": "Verified",
+      "result": {
+        "name": "Unknown",
+        "type": "N/A",
+        "usedFor": "N/A",
+        "detailedSummary": "The provided image depicts a plant with signs of disease rather than a human medicinal product. As a medical information assistant, I cannot identify or provide data for agricultural or non-pharmaceutical items.",
+        "dosage": "N/A",
+        "sideEffects": [
+          "Consult a healthcare professional for side-effect guidance."
+        ],
+        "alternatives": [
+          "Consult a healthcare professional for alternatives."
+        ],
+        "precautions": [],
+        "confidence": 0
+      }
+    },
+    {
+      "id": 4,
+      "clientId": "a972111f-c368-4c35-b18b-7927f9818047",
+      "createdAt": "2026-03-23T11:12:15.559Z",
+      "mode": "scan",
+      "input": "Efekto-Treating-humidity-and-fungal-disease-in-plants-02.jpg",
+      "fileName": "Efekto-Treating-humidity-and-fungal-disease-in-plants-02.jpg",
+      "status": "Verified",
+      "result": {
+        "name": "Unknown",
+        "type": "N/A",
+        "usedFor": "N/A",
+        "detailedSummary": "The image provided shows a plant with signs of disease rather than a human medicine package. As a medical assistant, I cannot provide information on agricultural products or plant treatments.",
+        "dosage": "N/A",
+        "sideEffects": [
+          "Consult a healthcare professional for side-effect guidance."
+        ],
+        "alternatives": [
+          "Consult a healthcare professional for alternatives."
+        ],
+        "precautions": [],
+        "confidence": 0
+      }
+    },
+    {
+      "id": 3,
+      "clientId": "a972111f-c368-4c35-b18b-7927f9818047",
+      "createdAt": "2026-03-23T11:11:28.925Z",
+      "mode": "scan",
+      "input": "Efekto-Treating-humidity-and-fungal-disease-in-plants-02.jpg",
+      "fileName": "Efekto-Treating-humidity-and-fungal-disease-in-plants-02.jpg",
+      "status": "Verified",
+      "result": {
+        "name": "Unknown",
+        "type": "N/A",
+        "usedFor": "N/A",
+        "detailedSummary": "The provided image depicts a plant with signs of fungal disease rather than a human medicine package. As a medical information assistant, I cannot identify or provide guidance on agricultural products or plant treatments.",
+        "dosage": "N/A",
+        "sideEffects": [
+          "Consult a healthcare professional for side-effect guidance."
+        ],
+        "alternatives": [
+          "Consult a healthcare professional for alternatives."
+        ],
+        "precautions": [],
+        "confidence": 0
+      }
+    },
+    {
+      "id": 2,
+      "clientId": "a972111f-c368-4c35-b18b-7927f9818047",
+      "createdAt": "2026-03-23T10:53:17.471Z",
+      "mode": "search",
+      "input": "jkjkjkl",
+      "fileName": null,
+      "status": "Verified",
+      "result": {
+        "name": "Unknown",
+        "type": "N/A",
+        "usedFor": "N/A",
+        "detailedSummary": "The provided input does not correspond to a known medication or medical symptom. Please provide a valid medicine name or symptom list for information.",
+        "dosage": "N/A",
+        "sideEffects": [
+          "Consult a healthcare professional for side-effect guidance."
+        ],
+        "alternatives": [
+          "Consult a healthcare professional for alternatives."
+        ],
+        "precautions": [],
+        "confidence": 0
+      }
+    },
+    {
+      "id": 1,
+      "clientId": "a972111f-c368-4c35-b18b-7927f9818047",
+      "createdAt": "2026-03-23T10:48:56.721Z",
+      "mode": "scan",
+      "input": "fever.jpeg",
+      "fileName": "fever.jpeg",
+      "status": "Verified",
+      "result": {
+        "name": "Aceclofenac & Paracetamol (NIMRISE-AP)",
+        "type": "NSAID and Analgesic Combination",
+        "usedFor": "Relief of pain and inflammation in conditions like rheumatoid arthritis, osteoarthritis, and ankylosing spondylitis.",
+        "detailedSummary": "This medication combines Aceclofenac, an anti-inflammatory drug, with Paracetamol, a pain reliever and fever reducer. It works by blocking chemical messengers in the brain that cause pain and inflammation.",
+        "dosage": "Commonly one tablet twice daily for adults. Always follow a healthcare provider's specific instructions.",
+        "sideEffects": [
+          "Nausea or vomiting",
+          "Stomach pain",
+          "Dizziness or drowsiness"
+        ],
+        "alternatives": [
+          "Ibuprofen",
+          "Naproxen",
+          "Diclofenac"
+        ],
+        "precautions": [
+          "Avoid alcohol consumption",
+          "Consult doctor if pregnant",
+          "Monitor liver and kidney health"
+        ],
+        "confidence": 0.95
+      }
+    }
+  ]
+}
